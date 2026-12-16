@@ -1,0 +1,14 @@
+[
+  {"investor": "Priya Nair", "firm": "Northwind Capital", "month": "July", "topic": "customer churn", "reaction": "Asked two follow-up questions about churn and said she reads that section first", "style_note": "Prefers short updates under 120 words with bullet points"},
+  {"investor": "Priya Nair", "firm": "Northwind Capital", "month": "August", "topic": "enterprise pipeline", "reaction": "Ignored the pipeline section and replied only about churn", "style_note": "Skip long pipeline detail"},
+  {"investor": "Priya Nair", "firm": "Northwind Capital", "month": "September", "topic": "churn dropped from 3.4% to 2.8%", "reaction": "Replied within an hour saying it was great news", "style_note": "Likes exact numbers"},
+  {"investor": "Daniel Brooks", "firm": "Lakeview Ventures", "month": "July", "topic": "hiring plan", "reaction": "Asked how many engineers were hired and the impact on runway", "style_note": "Wants runway and burn in every update"},
+  {"investor": "Daniel Brooks", "firm": "Lakeview Ventures", "month": "August", "topic": "cash runway", "reaction": "Asked for runway in months and the burn multiple", "style_note": "Prefers detailed numbers and a table"},
+  {"investor": "Daniel Brooks", "firm": "Lakeview Ventures", "month": "September", "topic": "new CFO hire", "reaction": "Asked to be introduced to the new CFO", "style_note": "Likes being asked for advice and introductions"},
+  {"investor": "Meera Shah", "firm": "Orchid Partners", "month": "July", "topic": "product launch", "reaction": "Was excited and offered two customer introductions", "style_note": "Likes product wins and customer stories"},
+  {"investor": "Meera Shah", "firm": "Orchid Partners", "month": "August", "topic": "new customer logos", "reaction": "Asked for a case study to share with her network", "style_note": "Likes storytelling more than raw numbers"},
+  {"investor": "Meera Shah", "firm": "Orchid Partners", "month": "September", "topic": "bug-heavy release", "reaction": "Was unhappy that the bad news was buried at the end", "style_note": "Wants bad news upfront in an honest tone"},
+  {"investor": "Tom Reyes", "firm": "Summit Angels", "month": "July", "topic": "fundraising timeline", "reaction": "Asked when the next round opens", "style_note": "Short emails, interested in fundraising"},
+  {"investor": "Tom Reyes", "firm": "Summit Angels", "month": "August", "topic": "long 600-word update", "reaction": "Did not reply at all", "style_note": "Never send Tom more than 100 words"},
+  {"investor": "Tom Reyes", "firm": "Summit Angels", "month": "September", "topic": "next round with three specific intro asks", "reaction": "Replied with two warm introductions", "style_note": "Responds to specific, clear asks"}
+]
